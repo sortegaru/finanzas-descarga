@@ -4,7 +4,7 @@ App de finanzas personales para Android.
 
 ## Descargar
 
-👉 **[Descargar Finanzas.apk](https://github.com/sortegaru/finanzas-descarga/raw/main/Finanzas.apk)** (versión 1.0.20)
+👉 **[Descargar Finanzas.apk](https://github.com/sortegaru/finanzas-descarga/raw/main/Finanzas.apk)** (versión 1.0.22)
 
 ## Cómo instalarla
 
@@ -13,4 +13,4 @@ App de finanzas personales para Android.
 3. Si el celular pregunta, permite **instalar apps de fuentes desconocidas** para el navegador o el gestor de archivos.
 4. Toca **Instalar** y luego **Abrir**.
 
-Todos los datos quedan solo en tu celular: la app no sube nada a internet.
+Todos los datos quedan solo en tu celular: la app no sube nada a internet. Para que el dictado por voz tampoco use internet, descarga el español sin conexión cuando la app te lo sugiera.
