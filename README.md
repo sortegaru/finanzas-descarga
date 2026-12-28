@@ -4,7 +4,7 @@ App de finanzas personales para Android.
 
 ## Descargar
 
-👉 **[Descargar Finanzas.apk](https://github.com/sortegaru/finanzas-descarga/raw/main/Finanzas.apk)** (versión 1.0.22)
+👉 **[Descargar Finanzas.apk](https://github.com/sortegaru/finanzas-descarga/raw/main/Finanzas.apk)** (versión 1.0.23)
 
 ## Cómo instalarla
 
